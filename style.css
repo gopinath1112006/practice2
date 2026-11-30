@@ -1,0 +1,145 @@
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+
+/* Header */
+
+header {
+    background-color: #111;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 20px;
+}
+
+
+/* Navigation Hover */
+
+nav a:hover {
+    color: #00bfff;
+}
+
+
+/* Sections */
+
+section {
+    padding: 60px 10%;
+}
+
+
+/* Home */
+
+#home {
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+/* Headings */
+
+h2 {
+    margin-bottom: 20px;
+}
+
+
+/* Paragraph */
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+/* Button */
+
+button {
+    background-color: #111;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    cursor: pointer;
+
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #00bfff;
+}
+
+
+/* Skills */
+
+#skills ul {
+    list-style: none;
+
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#skills li {
+    background-color: white;
+
+    padding: 15px 25px;
+
+    border-radius: 8px;
+}
+
+
+/* Projects */
+
+.project {
+    background-color: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #111;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
